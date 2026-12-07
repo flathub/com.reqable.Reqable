@@ -62,8 +62,8 @@ modules:
 
       - type: file
         only-arches: [x86_64]
-        url: https://github.com/reqable/reqable-app/releases/download/3.3.17/reqable-app-linux-x86_64.deb
-        sha256: 5d7a11eff2c4a8be2de02c65743a8d8900174572ffad78b0a6d449e74e2de08c
+        url: https://github.com/reqable/reqable-app/releases/download/3.3.18/reqable-app-linux-x86_64.deb
+        sha256: 75f3c51902b172a808e957fd870019cb69089824f510ba21f186e4a88611e66d
         x-checker-data:
           type: json
           url: https://api.github.com/repos/reqable/reqable-app/releases/latest
